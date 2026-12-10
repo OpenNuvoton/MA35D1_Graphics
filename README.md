@@ -39,6 +39,7 @@ by DMA-BUF, with no CPU copy.
 | `qt/etnaviv2d-qpa/` | The Qt5 platform plugin (`src/`), Makefile / `.pro`, tests |
 | `qt/etnaviv2d-qpa/tests/etnaviv2d_benchmark/` | 2D operations + composite benchmark |
 | `qt/demos/` | `cockpit` and `dashboard` demos, asset generator, runner (see `qt/demos/README.md`) |
+| `gst/nucanvas/` | GStreamer element: several video streams in one shared NV12 canvas, zero-copy VPU decode into its cells (see its README) |
 | `weston/ivi/` | `weston-ivi.ini` and `nu-hmi-controller`, the ivi-shell layer controller plugin |
 
 ## Build
